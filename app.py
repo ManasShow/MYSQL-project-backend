@@ -26,7 +26,17 @@ class Flipkart:
             sys.exit(1000)
 
     def register(self):
-        pass
+        name = input("Enter the name")
+        email = input("enter the email")
+        password = input("enter the password")
 
+        response = self.obj.register(name,email,password)
+
+        if response:
+            print("registration successfull")
+        else:
+            print("failed")
+
+        self.menu()
 
 obj = Flipkart()
